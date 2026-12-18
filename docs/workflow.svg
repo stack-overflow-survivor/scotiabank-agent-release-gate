@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="240" viewBox="0 0 980 240" role="img" aria-label="Agent release gate workflow">
+  <rect width="980" height="240" fill="#0b1f35"/>
+  <text x="490" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Bank Agent Release Gate</text>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#10243e">
+    <rect x="30" y="80" width="170" height="90" rx="12" fill="#dceeff"/>
+    <text x="115" y="112" text-anchor="middle" font-weight="bold">Ingest Trace</text>
+    <text x="115" y="136" text-anchor="middle">role chunks tools</text>
+    <text x="115" y="156" text-anchor="middle">cited answer</text>
+    <rect x="265" y="80" width="190" height="90" rx="12" fill="#ffe9c9"/>
+    <text x="360" y="112" text-anchor="middle" font-weight="bold">Run Checks</text>
+    <text x="360" y="136" text-anchor="middle">grounding numbers</text>
+    <text x="360" y="156" text-anchor="middle">privacy tools budget</text>
+    <rect x="520" y="80" width="170" height="90" rx="12" fill="#ffd9d9"/>
+    <text x="605" y="112" text-anchor="middle" font-weight="bold">Decision Point</text>
+    <text x="605" y="136" text-anchor="middle">pass or block</text>
+    <text x="605" y="156" text-anchor="middle">with reasons</text>
+    <rect x="755" y="80" width="195" height="90" rx="12" fill="#d8f3dc"/>
+    <text x="852" y="112" text-anchor="middle" font-weight="bold">Audit Output</text>
+    <text x="852" y="136" text-anchor="middle">redacted answer</text>
+    <text x="852" y="156" text-anchor="middle">hash chained trace</text>
+  </g>
+  <g stroke="#ffffff" stroke-width="3" fill="none">
+    <path d="M200 125 H258"/>
+    <path d="M455 125 H513"/>
+    <path d="M690 125 H748"/>
+  </g>
+  <g fill="#ffffff">
+    <polygon points="258,125 244,117 244,133"/>
+    <polygon points="513,125 499,117 499,133"/>
+    <polygon points="748,125 734,117 734,133"/>
+  </g>
+  <circle r="8" fill="#ffb703">
+    <animateMotion dur="4s" repeatCount="indefinite" path="M115 125 H360 H605 H852"/>
+  </circle>
+  <circle r="5" fill="#8ecae6">
+    <animateMotion dur="4s" begin="1.3s" repeatCount="indefinite" path="M115 125 H360 H605 H852"/>
+  </circle>
+  <text x="490" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#cfe3f5">Synthetic traces only. Unsafe traces stop before release.</text>
+</svg>

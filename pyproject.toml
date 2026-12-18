@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scotiabank-agent-release-gate"
+version = "0.1.0"
+description = "Blocks unsafe bank agent releases with grounding policy and tool permission checks"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+release-gate = "release_gate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
