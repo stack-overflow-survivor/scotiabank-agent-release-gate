@@ -2,7 +2,9 @@
 
 A release gate that checks bank agent traces for grounding, privacy, tool permission, and budget failures before production.
 
-![Animated workflow](docs/workflow.svg)
+## Visual Demo
+
+![Animated workflow from bank agent trace to pass or block decision](docs/demo.gif)
 
 ## Problem And Use Case
 
